@@ -1,4 +1,4 @@
-# cisco-packet-tracer-labs
+
 # Cisco Packet Tracer Networking Labs
 
 A collection of hands-on network topologies, simulations, and Cisco IOS CLI configurations covering **VLANs**, **IP Routing**, and **Network Address Translation (NAT)**.
